@@ -8,3 +8,4 @@ lean_id,snapshot_utc,game_id,game,market,side,bet,line,book,price,pinnacle,fair_
 7,2026-11-25T18:01:31Z,2026_12_CHI_DET,CHI at DET,anytime_td,yes,D'Andre Swift anytime TD,0.5,BetRivers,-110,-126,53.4,2.0,,,,,,Pending,
 8,2026-11-26T01:21:04Z,2026_12_KC_BUF,KC at BUF,anytime_td,yes,Rashee Rice anytime TD,0.5,BetMGM,240,+207,29.7,1.1,,,,,,Pending,
 9,2026-11-26T01:21:04Z,2026_12_KC_BUF,KC at BUF,anytime_td,yes,Josh Allen anytime TD,0.5,BetRivers,-109,-120,52.2,0.1,,,,,,Pending,
+10,2026-11-28T18:00:49Z,2026_12_TEN_JAX,TEN at JAX,spreads,away,Tennessee Titans +14,14.0,Caesars,-108,+14.5 -123,53.7,0.5,-3.0,,,,,Pending,
