@@ -9,3 +9,5 @@ lean_id,snapshot_utc,game_id,game,market,side,bet,line,book,price,pinnacle,fair_
 8,2026-11-26T01:21:04Z,2026_12_KC_BUF,KC at BUF,anytime_td,yes,Rashee Rice anytime TD,0.5,BetMGM,240,+207,29.7,1.1,,,,,,Pending,
 9,2026-11-26T01:21:04Z,2026_12_KC_BUF,KC at BUF,anytime_td,yes,Josh Allen anytime TD,0.5,BetRivers,-109,-120,52.2,0.1,,,,,,Pending,
 10,2026-11-28T18:00:49Z,2026_12_TEN_JAX,TEN at JAX,spreads,away,Tennessee Titans +14,14.0,Caesars,-108,+14.5 -123,53.7,0.5,-3.0,,,,,Pending,
+11,2026-11-29T01:21:11Z,2026_12_LV_CLE,LV at CLE,totals,over,Over 38,38.0,Bovada,-108,39.5 -101,48.5,0.9,-8.9,,,,,Pending,
+12,2026-11-29T01:21:11Z,2026_12_LV_CLE,LV at CLE,anytime_td,yes,Harold Fannin Jr. anytime TD,0.5,BetMGM,195,+168,34.0,0.4,,,,,,Pending,
