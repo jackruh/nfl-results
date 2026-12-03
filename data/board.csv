@@ -1,12 +1,17 @@
 snapshot_utc,game_id,game,market,side,bet,line,book,price,pinnacle,fair_pct,ev_pct,worst_ev_pct
-2026-11-30T01:16:06Z,2026_12_CAR_TB,CAR at TB,spreads,home,Tampa Bay Buccaneers -3,-3.0,Caesars,-113,-3 -112,51.4,-2.9,-4.7
-2026-11-30T01:16:06Z,2026_12_CAR_TB,CAR at TB,spreads,away,Carolina Panthers +3,3.0,BetMGM,100,+3 +100,48.6,-2.5,-5.9
-2026-11-30T01:16:06Z,2026_12_CAR_TB,CAR at TB,totals,over,Over 43.5,43.5,DraftKings,-110,43.5 -114,51.5,-1.8,-4.1
-2026-11-30T01:16:06Z,2026_12_CAR_TB,CAR at TB,totals,under,Under 44,44.0,Bovada,-112,43.5 -101,48.5,-4.6,-7.3
-2026-11-30T01:16:06Z,2026_12_CAR_TB,CAR at TB,anytime_td,yes,Tetairoa McMillan anytime TD,0.5,BetMGM,195,+168,34.0,0.4,
-2026-11-30T01:16:06Z,2026_12_CAR_TB,CAR at TB,anytime_td,yes,Chuba Hubbard anytime TD,0.5,FanDuel,105,+103,46.3,-5.2,
-2026-11-30T01:16:06Z,2026_12_CAR_TB,CAR at TB,anytime_td,yes,Bucky Irving anytime TD,0.5,DraftKings,-125,-124,52.5,-5.5,
-2026-11-30T01:16:06Z,2026_12_CAR_TB,CAR at TB,anytime_td,yes,Emeka Egbuka anytime TD,0.5,BetMGM,175,+185,31.7,-12.7,
-2026-11-30T01:16:06Z,2026_12_CAR_TB,CAR at TB,anytime_td,yes,Jalen Coker anytime TD,0.5,BetRivers,280,+280,22.7,-13.8,
-2026-11-30T01:16:06Z,2026_12_CAR_TB,CAR at TB,anytime_td,yes,Cade Otton anytime TD,0.5,BetMGM,360,+345,18.7,-14.2,
-2026-11-30T01:16:06Z,2026_12_CAR_TB,CAR at TB,anytime_td,yes,Kenny Gainwell anytime TD,0.5,BetRivers,290,+300,21.3,-16.9,
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,spreads,home,Los Angeles Rams +1,1.0,BetOnline,-105,+1.5 -111,51.3,-1.9,-6.0
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,spreads,away,Kansas City Chiefs -1.5,-1.5,FanDuel,100,-1.5 +100,48.7,-2.5,-6.8
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,totals,over,Over 43.5,43.5,Caesars,-104,43 -115,51.9,-1.7,-4.4
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,totals,under,Under 43.5,43.5,BetOnline,-110,43 +102,48.1,-4.7,-7.4
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,anytime_td,yes,Konata Mumpfield anytime TD,0.5,Bovada,370,+323,20.5,-3.6,
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,anytime_td,yes,Rashee Rice anytime TD,0.5,BetMGM,280,+257,25.0,-4.9,
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,anytime_td,yes,Emmett Johnson anytime TD,0.5,BetMGM,333,+303,21.8,-5.8,
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,anytime_td,yes,Travis Kelce anytime TD,0.5,BetMGM,240,+227,27.7,-5.9,
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,anytime_td,yes,Kyren Williams anytime TD,0.5,BetRivers,145,+145,38.2,-6.4,
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,anytime_td,yes,Blake Corum anytime TD,0.5,BetMGM,-115,-110,50.0,-6.5,
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,anytime_td,yes,Josh Downs anytime TD,0.5,BetMGM,325,+300,21.9,-6.8,
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,anytime_td,yes,Kenneth Walker III anytime TD,0.5,BetRivers,-125,-115,51.2,-7.9,
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,anytime_td,yes,Colby Parkinson anytime TD,0.5,Fanatics,450,+430,15.6,-14.2,
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,anytime_td,yes,Tyler Higbee anytime TD,0.5,Fanatics,370,+370,18.1,-15.0,
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,anytime_td,yes,Xavier Worthy anytime TD,0.5,Fanatics,550,+512,13.0,-15.8,
+2026-12-03T20:20:23Z,2026_13_KC_LA,KC at LA,anytime_td,yes,Xavier Smith anytime TD,0.5,BetRivers,850,+717,8.7,-17.8,
