@@ -1,29 +1,17 @@
 snapshot_utc,game_id,game,market,side,bet,line,book,price,pinnacle,fair_pct,ev_pct,worst_ev_pct
-2026-12-05T18:00:57Z,2026_13_CIN_CLE,CIN at CLE,spreads,home,Cleveland Browns +7,7.0,FanDuel,-106,+7.5 -121,53.1,-1.1,-3.4
-2026-12-05T18:00:57Z,2026_13_CIN_CLE,CIN at CLE,spreads,away,Cincinnati Bengals -8,-8.0,BetOnline,109,-7.5 +107,46.9,-4.5,-7.4
-2026-12-05T18:00:57Z,2026_13_CIN_CLE,CIN at CLE,totals,over,Over 41,41.0,BetOnline,100,41 +101,48.1,-3.7,-7.1
-2026-12-05T18:00:57Z,2026_13_CIN_CLE,CIN at CLE,totals,under,Under 40.5,40.5,Caesars,-105,41 -116,51.9,-2.1,-4.7
-2026-12-05T18:00:57Z,2026_13_DET_ATL,DET at ATL,spreads,home,Atlanta Falcons +6.5,6.5,BetOnline,-101,+6.5 -103,49.3,-1.9,-5.0
-2026-12-05T18:00:57Z,2026_13_DET_ATL,DET at ATL,spreads,away,Detroit Lions -6.5,-6.5,DraftKings,-112,-6.5 -109,50.7,-4.1,-6.7
-2026-12-05T18:00:57Z,2026_13_DET_ATL,DET at ATL,totals,over,Over 53.5,53.5,BetRivers,-108,54 -107,50.0,-0.6,-4.4
-2026-12-05T18:00:57Z,2026_13_DET_ATL,DET at ATL,totals,under,Under 54,54.0,Bovada,-110,54 -107,50.0,-4.4,-9.1
-2026-12-05T18:00:57Z,2026_13_GB_NO,GB at NO,spreads,home,New Orleans Saints +6.5,6.5,BetRivers,-108,+6 -108,50.5,0.7,-5.8
-2026-12-05T18:00:57Z,2026_13_GB_NO,GB at NO,spreads,away,Green Bay Packers -6,-6.0,BetOnline,-104,-6 -104,49.5,-2.7,-10.4
-2026-12-05T18:00:57Z,2026_13_GB_NO,GB at NO,totals,over,Over 42.5,42.5,BetRivers,-121,43.5 -112,51.0,-0.5,-4.6
-2026-12-05T18:00:57Z,2026_13_GB_NO,GB at NO,totals,under,Under 43.5,43.5,BetOnline,-105,43.5 -103,49.0,-4.4,-12.8
-2026-12-05T18:00:57Z,2026_13_JAX_CHI,JAX at CHI,spreads,home,Chicago Bears -3,-3.0,BetOnline,-105,-3 -107,50.2,-1.8,-5.3
-2026-12-05T18:00:57Z,2026_13_JAX_CHI,JAX at CHI,spreads,away,Jacksonville Jaguars +3,3.0,FanDuel,-106,+3 -105,49.8,-3.0,-6.4
-2026-12-05T18:00:57Z,2026_13_JAX_CHI,JAX at CHI,totals,over,Over 43,43.0,Bovada,-112,43 -108,50.2,-4.8,-9.1
-2026-12-05T18:00:57Z,2026_13_JAX_CHI,JAX at CHI,totals,under,Under 43.5,43.5,BetRivers,-107,43 -106,49.8,-0.3,-4.0
-2026-12-05T18:00:57Z,2026_13_LAC_TB,LAC at TB,spreads,home,Tampa Bay Buccaneers -6,-6.0,BetOnline,-105,-6 -104,49.5,-3.2,-5.8
-2026-12-05T18:00:57Z,2026_13_LAC_TB,LAC at TB,spreads,away,Los Angeles Chargers +5.5,5.5,FanDuel,100,+6 -108,50.5,-2.8,-5.5
-2026-12-05T18:00:57Z,2026_13_LAC_TB,LAC at TB,totals,over,Over 41.5,41.5,Caesars,-106,41.5 -111,50.9,-1.1,-4.4
-2026-12-05T18:00:57Z,2026_13_LAC_TB,LAC at TB,totals,under,Under 41.5,41.5,BetRivers,-108,41.5 -103,49.1,-5.4,-8.2
-2026-12-05T18:00:57Z,2026_13_SF_NYG,SF at NYG,spreads,home,New York Giants +6.5,6.5,Caesars,-104,+7 -116,52.2,-2.0,-4.6
-2026-12-05T18:00:57Z,2026_13_SF_NYG,SF at NYG,spreads,away,San Francisco 49ers -6.5,-6.5,BetMGM,-108,-7 +103,47.8,-3.6,-6.4
-2026-12-05T18:00:57Z,2026_13_SF_NYG,SF at NYG,totals,over,Over 46,46.0,BetRivers,-110,46 -114,51.5,-1.7,-4.4
-2026-12-05T18:00:57Z,2026_13_SF_NYG,SF at NYG,totals,under,Under 46.5,46.5,BetMGM,-110,46 -101,48.5,-4.7,-7.4
-2026-12-05T18:00:57Z,2026_13_WAS_TEN,WAS at TEN,spreads,home,Tennessee Titans +3.5,3.5,Fanatics,-105,+3.5 -105,49.8,-2.8,-5.0
-2026-12-05T18:00:57Z,2026_13_WAS_TEN,WAS at TEN,spreads,away,Washington Commanders -3.5,-3.5,Caesars,-110,-3.5 -107,50.2,-4.1,-6.1
-2026-12-05T18:00:57Z,2026_13_WAS_TEN,WAS at TEN,totals,over,Over 42.5,42.5,BetOnline,-114,43.5 +103,47.6,-4.0,-5.5
-2026-12-05T18:00:57Z,2026_13_WAS_TEN,WAS at TEN,totals,under,Under 43,43.0,BetMGM,-110,43.5 -118,52.4,-3.2,-5.9
+2026-12-05T21:06:00Z,2026_13_BUF_NE,BUF at NE,spreads,home,New England Patriots +9.5,9.5,FanDuel,-115,+10 -125,54.0,-1.8,-4.7
+2026-12-05T21:06:00Z,2026_13_BUF_NE,BUF at NE,spreads,away,Buffalo Bills -8.5,-8.5,BetMGM,-108,-10 +111,46.0,-3.5,-7.3
+2026-12-05T21:06:00Z,2026_13_BUF_NE,BUF at NE,totals,over,Over 44,44.0,BetRivers,-108,43.5 -118,52.4,-2.4,-4.0
+2026-12-05T21:06:00Z,2026_13_BUF_NE,BUF at NE,totals,under,Under 43.5,43.5,FanDuel,100,43.5 +103,47.6,-4.7,-6.7
+2026-12-05T21:06:00Z,2026_13_CAR_MIN,CAR at MIN,spreads,home,Minnesota Vikings -6.5,-6.5,FanDuel,-115,-7 -106,50.0,-1.8,-6.2
+2026-12-05T21:06:00Z,2026_13_CAR_MIN,CAR at MIN,spreads,away,Carolina Panthers +7,7.0,BetOnline,-105,+7 -106,50.0,-2.3,-7.3
+2026-12-05T21:06:00Z,2026_13_CAR_MIN,CAR at MIN,totals,over,Over 44.5,44.5,Caesars,-104,44.5 -106,49.8,-2.4,-5.8
+2026-12-05T21:06:00Z,2026_13_CAR_MIN,CAR at MIN,totals,under,Under 44.5,44.5,FanDuel,-108,44.5 -108,50.2,-3.3,-6.8
+2026-12-05T21:06:00Z,2026_13_MIA_DEN,MIA at DEN,spreads,home,Denver Broncos -17,-17.0,Caesars,-108,-17 -104,49.5,-4.4,-7.1
+2026-12-05T21:06:00Z,2026_13_MIA_DEN,MIA at DEN,spreads,away,Miami Dolphins +16.5,16.5,DraftKings,102,+17 -108,50.5,-1.2,-4.4
+2026-12-05T21:06:00Z,2026_13_MIA_DEN,MIA at DEN,totals,over,Over 36,36.0,BetMGM,-110,36.5 -107,50.0,-1.3,-5.4
+2026-12-05T21:06:00Z,2026_13_MIA_DEN,MIA at DEN,totals,under,Under 36.5,36.5,BetRivers,-109,36.5 -107,50.0,-4.1,-7.6
+2026-12-05T21:06:00Z,2026_13_PHI_ARI,PHI at ARI,spreads,home,Arizona Cardinals +3.5,3.5,FanDuel,100,+4 -106,50.0,-3.0,-6.0
+2026-12-05T21:06:00Z,2026_13_PHI_ARI,PHI at ARI,spreads,away,Philadelphia Eagles -4,-4.0,Caesars,-106,-4 -106,50.0,-2.7,-5.6
+2026-12-05T21:06:00Z,2026_13_PHI_ARI,PHI at ARI,totals,over,Over 38,38.0,BetMGM,-108,38 -108,50.2,-3.2,-4.8
+2026-12-05T21:06:00Z,2026_13_PHI_ARI,PHI at ARI,totals,under,Under 37.5,37.5,DraftKings,-103,38 -106,49.8,-3.9,-6.1
