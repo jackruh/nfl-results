@@ -1,17 +1,5 @@
 snapshot_utc,game_id,game,market,side,bet,line,book,price,pinnacle,fair_pct,ev_pct,worst_ev_pct
-2026-12-05T21:06:00Z,2026_13_BUF_NE,BUF at NE,spreads,home,New England Patriots +9.5,9.5,FanDuel,-115,+10 -125,54.0,-1.8,-4.7
-2026-12-05T21:06:00Z,2026_13_BUF_NE,BUF at NE,spreads,away,Buffalo Bills -8.5,-8.5,BetMGM,-108,-10 +111,46.0,-3.5,-7.3
-2026-12-05T21:06:00Z,2026_13_BUF_NE,BUF at NE,totals,over,Over 44,44.0,BetRivers,-108,43.5 -118,52.4,-2.4,-4.0
-2026-12-05T21:06:00Z,2026_13_BUF_NE,BUF at NE,totals,under,Under 43.5,43.5,FanDuel,100,43.5 +103,47.6,-4.7,-6.7
-2026-12-05T21:06:00Z,2026_13_CAR_MIN,CAR at MIN,spreads,home,Minnesota Vikings -6.5,-6.5,FanDuel,-115,-7 -106,50.0,-1.8,-6.2
-2026-12-05T21:06:00Z,2026_13_CAR_MIN,CAR at MIN,spreads,away,Carolina Panthers +7,7.0,BetOnline,-105,+7 -106,50.0,-2.3,-7.3
-2026-12-05T21:06:00Z,2026_13_CAR_MIN,CAR at MIN,totals,over,Over 44.5,44.5,Caesars,-104,44.5 -106,49.8,-2.4,-5.8
-2026-12-05T21:06:00Z,2026_13_CAR_MIN,CAR at MIN,totals,under,Under 44.5,44.5,FanDuel,-108,44.5 -108,50.2,-3.3,-6.8
-2026-12-05T21:06:00Z,2026_13_MIA_DEN,MIA at DEN,spreads,home,Denver Broncos -17,-17.0,Caesars,-108,-17 -104,49.5,-4.4,-7.1
-2026-12-05T21:06:00Z,2026_13_MIA_DEN,MIA at DEN,spreads,away,Miami Dolphins +16.5,16.5,DraftKings,102,+17 -108,50.5,-1.2,-4.4
-2026-12-05T21:06:00Z,2026_13_MIA_DEN,MIA at DEN,totals,over,Over 36,36.0,BetMGM,-110,36.5 -107,50.0,-1.3,-5.4
-2026-12-05T21:06:00Z,2026_13_MIA_DEN,MIA at DEN,totals,under,Under 36.5,36.5,BetRivers,-109,36.5 -107,50.0,-4.1,-7.6
-2026-12-05T21:06:00Z,2026_13_PHI_ARI,PHI at ARI,spreads,home,Arizona Cardinals +3.5,3.5,FanDuel,100,+4 -106,50.0,-3.0,-6.0
-2026-12-05T21:06:00Z,2026_13_PHI_ARI,PHI at ARI,spreads,away,Philadelphia Eagles -4,-4.0,Caesars,-106,-4 -106,50.0,-2.7,-5.6
-2026-12-05T21:06:00Z,2026_13_PHI_ARI,PHI at ARI,totals,over,Over 38,38.0,BetMGM,-108,38 -108,50.2,-3.2,-4.8
-2026-12-05T21:06:00Z,2026_13_PHI_ARI,PHI at ARI,totals,under,Under 37.5,37.5,DraftKings,-103,38 -106,49.8,-3.9,-6.1
+2026-12-06T01:21:11Z,2026_13_HOU_PIT,HOU at PIT,spreads,home,Pittsburgh Steelers +2.5,2.5,BetRivers,-110,+2.5 -114,51.8,-1.0,-4.3
+2026-12-06T01:21:11Z,2026_13_HOU_PIT,HOU at PIT,spreads,away,Houston Texans -2,-2.0,BetMGM,-108,-2.5 +102,48.2,-4.5,-8.0
+2026-12-06T01:21:11Z,2026_13_HOU_PIT,HOU at PIT,totals,over,Over 36.5,36.5,BetOnline,-105,37 +103,47.6,-4.2,-8.4
+2026-12-06T01:21:11Z,2026_13_HOU_PIT,HOU at PIT,totals,under,Under 37,37.0,BetRivers,-112,37 -118,52.4,-0.9,-4.8
