@@ -1,11 +1,13 @@
 snapshot_utc,game_id,game,market,side,bet,line,book,price,pinnacle,fair_pct,ev_pct,worst_ev_pct
-2026-12-07T01:16:13Z,2026_13_DAL_SEA,DAL at SEA,spreads,home,Seattle Seahawks -6.5,-6.5,BetRivers,-108,-7 -101,48.9,-1.0,-5.2
-2026-12-07T01:16:13Z,2026_13_DAL_SEA,DAL at SEA,spreads,away,Dallas Cowboys +7,7.0,DraftKings,-112,+7 -111,51.1,-3.0,-8.4
-2026-12-07T01:16:13Z,2026_13_DAL_SEA,DAL at SEA,totals,over,Over 51.5,51.5,FanDuel,-105,51.5 -108,50.2,-1.9,-5.7
-2026-12-07T01:16:13Z,2026_13_DAL_SEA,DAL at SEA,totals,under,Under 51.5,51.5,BetOnline,-106,51.5 -106,49.8,-3.3,-6.9
-2026-12-07T01:16:13Z,2026_13_DAL_SEA,DAL at SEA,anytime_td,yes,CeeDee Lamb anytime TD,0.5,BetMGM,120,+107,45.3,-0.3,
-2026-12-07T01:16:13Z,2026_13_DAL_SEA,DAL at SEA,anytime_td,yes,Jaxon Smith-Njigba anytime TD,0.5,FanDuel,-180,-186,62.5,-2.7,
-2026-12-07T01:16:13Z,2026_13_DAL_SEA,DAL at SEA,anytime_td,yes,Zach Charbonnet anytime TD,0.5,BetRivers,-190,-189,62.9,-4.0,
-2026-12-07T01:16:13Z,2026_13_DAL_SEA,DAL at SEA,anytime_td,yes,Javonte Williams anytime TD,0.5,DraftKings,-130,-129,53.5,-5.3,
-2026-12-07T01:16:13Z,2026_13_DAL_SEA,DAL at SEA,anytime_td,yes,George Pickens anytime TD,0.5,BetMGM,175,+173,33.3,-8.5,
-2026-12-07T01:16:13Z,2026_13_DAL_SEA,DAL at SEA,anytime_td,yes,AJ Barner anytime TD,0.5,Bovada,215,+219,27.9,-12.1,
+2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,spreads,home,New England Patriots +4.5,4.5,DraftKings,-101,+4.5 -104,49.5,-1.4,-6.2
+2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,spreads,away,Minnesota Vikings -4.5,-4.5,Bovada,-108,-4.5 -108,50.5,-2.8,-7.1
+2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,totals,over,Over 39.5,39.5,FanDuel,-105,39.5 -108,50.0,-2.4,-6.5
+2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,totals,under,Under 39.5,39.5,BetOnline,-105,39.5 -108,50.0,-2.4,-6.5
+2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Rhamondre Stevenson anytime TD,0.5,DraftKings,105,-102,47.6,-2.4,
+2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Aaron Jones anytime TD,0.5,FanDuel,145,+135,39.4,-3.4,
+2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Jordan Mason anytime TD,0.5,FanDuel,190,+178,32.6,-5.3,
+2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Justin Jefferson anytime TD,0.5,BetMGM,135,+143,38.0,-10.8,
+2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,T.J. Hockenson anytime TD,0.5,FanDuel,250,+259,24.3,-15.1,
+2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Hunter Henry anytime TD,0.5,BetMGM,450,+432,14.9,-18.3,
+2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Jordan Addison anytime TD,0.5,DraftKings,310,+345,18.7,-23.5,
+2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Tommy DeVito anytime TD,0.5,DraftKings,750,+710,8.0,-31.9,
