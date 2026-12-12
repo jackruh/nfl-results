@@ -1,13 +1,49 @@
 snapshot_utc,game_id,game,market,side,bet,line,book,price,pinnacle,fair_pct,ev_pct,worst_ev_pct
-2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,spreads,home,New England Patriots +4.5,4.5,DraftKings,-101,+4.5 -104,49.5,-1.4,-6.2
-2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,spreads,away,Minnesota Vikings -4.5,-4.5,Bovada,-108,-4.5 -108,50.5,-2.8,-7.1
-2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,totals,over,Over 39.5,39.5,FanDuel,-105,39.5 -108,50.0,-2.4,-6.5
-2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,totals,under,Under 39.5,39.5,BetOnline,-105,39.5 -108,50.0,-2.4,-6.5
-2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Rhamondre Stevenson anytime TD,0.5,DraftKings,105,-102,47.6,-2.4,
-2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Aaron Jones anytime TD,0.5,FanDuel,145,+135,39.4,-3.4,
-2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Jordan Mason anytime TD,0.5,FanDuel,190,+178,32.6,-5.3,
-2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Justin Jefferson anytime TD,0.5,BetMGM,135,+143,38.0,-10.8,
-2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,T.J. Hockenson anytime TD,0.5,FanDuel,250,+259,24.3,-15.1,
-2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Hunter Henry anytime TD,0.5,BetMGM,450,+432,14.9,-18.3,
-2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Jordan Addison anytime TD,0.5,DraftKings,310,+345,18.7,-23.5,
-2026-12-10T01:15:36Z,2026_14_MIN_NE,MIN at NE,anytime_td,yes,Tommy DeVito anytime TD,0.5,DraftKings,750,+710,8.0,-31.9,
+2026-12-12T18:01:05Z,2026_14_ATL_CLE,ATL at CLE,spreads,home,Cleveland Browns -3,-3.0,Fanatics,-110,-3.5 +111,46.0,-4.2,-7.9
+2026-12-12T18:01:05Z,2026_14_ATL_CLE,ATL at CLE,spreads,away,Atlanta Falcons +3,3.0,DraftKings,-101,+3.5 -125,54.0,-0.5,-4.2
+2026-12-12T18:01:05Z,2026_14_ATL_CLE,ATL at CLE,totals,over,Over 35.5,35.5,BetRivers,-109,36.5 +102,47.7,-2.3,-4.9
+2026-12-12T18:01:05Z,2026_14_ATL_CLE,ATL at CLE,totals,under,Under 36,36.0,Bovada,-112,36.5 -119,52.3,-3.9,-7.9
+2026-12-12T18:01:05Z,2026_14_CHI_MIA,CHI at MIA,spreads,home,Miami Dolphins +15.5,15.5,Caesars,-106,+16.5 -125,54.0,-1.4,-6.5
+2026-12-12T18:01:05Z,2026_14_CHI_MIA,CHI at MIA,spreads,away,Chicago Bears -15,-15.0,Bovada,-108,-16.5 +111,46.0,-2.2,-7.5
+2026-12-12T18:01:05Z,2026_14_CHI_MIA,CHI at MIA,totals,over,Over 41,41.0,Bovada,-105,41 -106,49.6,-3.1,-6.0
+2026-12-12T18:01:05Z,2026_14_CHI_MIA,CHI at MIA,totals,under,Under 40.5,40.5,FanDuel,100,41 -110,50.4,-2.5,-5.7
+2026-12-12T18:01:05Z,2026_14_DEN_NYJ,DEN at NYJ,spreads,home,New York Jets +3,3.0,BetOnline,-112,+2.5 +110,46.2,-5.6,-9.7
+2026-12-12T18:01:05Z,2026_14_DEN_NYJ,DEN at NYJ,spreads,away,Denver Broncos -2.5,-2.5,BetRivers,-118,-2.5 -124,53.8,-0.7,-2.9
+2026-12-12T18:01:05Z,2026_14_DEN_NYJ,DEN at NYJ,totals,over,Over 43,43.0,BetMGM,-108,43 -108,50.0,-3.6,-5.8
+2026-12-12T18:01:05Z,2026_14_DEN_NYJ,DEN at NYJ,totals,under,Under 43.5,43.5,FanDuel,-115,43 -108,50.0,-3.2,-5.8
+2026-12-12T18:01:05Z,2026_14_HOU_WAS,HOU at WAS,spreads,home,Washington Commanders +3,3.0,BetOnline,-105,+3 -103,49.3,-3.5,-6.2
+2026-12-12T18:01:05Z,2026_14_HOU_WAS,HOU at WAS,spreads,away,Houston Texans -3,-3.0,FanDuel,-108,-3 -109,50.7,-2.2,-7.2
+2026-12-12T18:01:05Z,2026_14_HOU_WAS,HOU at WAS,totals,over,Over 44.5,44.5,BetRivers,-109,45 -111,50.7,-0.5,-5.1
+2026-12-12T18:01:05Z,2026_14_HOU_WAS,HOU at WAS,totals,under,Under 45,45.0,BetOnline,-105,45 -105,49.3,-3.6,-9.3
+2026-12-12T18:01:05Z,2026_14_IND_PHI,IND at PHI,spreads,home,Philadelphia Eagles -3,-3.0,BetMGM,100,-3 +102,48.2,-3.4,-6.7
+2026-12-12T18:01:05Z,2026_14_IND_PHI,IND at PHI,spreads,away,Indianapolis Colts +3,3.0,FanDuel,-115,+3 -114,51.8,-2.9,-5.2
+2026-12-12T18:01:05Z,2026_14_IND_PHI,IND at PHI,totals,over,Over 41.5,41.5,BetRivers,-114,42 -111,50.7,-2.8,-5.5
+2026-12-12T18:01:05Z,2026_14_IND_PHI,IND at PHI,totals,under,Under 42.5,42.5,BetOnline,-110,42 -105,49.3,-3.6,-7.2
+2026-12-12T18:01:05Z,2026_14_KC_CIN,KC at CIN,spreads,home,Cincinnati Bengals +2.5,2.5,Caesars,100,+2.5 -102,49.1,-1.8,-8.2
+2026-12-12T18:01:05Z,2026_14_KC_CIN,KC at CIN,spreads,away,Kansas City Chiefs -2.5,-2.5,Bovada,-105,-2.5 -110,50.9,-0.6,-6.7
+2026-12-12T18:01:05Z,2026_14_KC_CIN,KC at CIN,totals,over,Over 47.5,47.5,BetRivers,-112,48.5 -106,49.6,-1.1,-7.4
+2026-12-12T18:01:05Z,2026_14_KC_CIN,KC at CIN,totals,under,Under 48.5,48.5,BetOnline,-105,48.5 -110,50.4,-1.5,-8.4
+2026-12-12T18:01:05Z,2026_14_NO_CAR,NO at CAR,spreads,home,Carolina Panthers -5.5,-5.5,DraftKings,-108,-5.5 -108,50.5,-2.8,-4.9
+2026-12-12T18:01:05Z,2026_14_NO_CAR,NO at CAR,spreads,away,New Orleans Saints +5.5,5.5,Caesars,-107,+5.5 -104,49.5,-4.2,-5.8
+2026-12-12T18:01:05Z,2026_14_NO_CAR,NO at CAR,totals,over,Over 44.5,44.5,BetRivers,-115,45.5 -106,49.6,-2.7,-6.2
+2026-12-12T18:01:05Z,2026_14_NO_CAR,NO at CAR,totals,under,Under 45.5,45.5,Caesars,-109,45.5 -110,50.4,-3.3,-7.3
+2026-12-12T18:01:05Z,2026_14_TB_BAL,TB at BAL,spreads,home,Baltimore Ravens -2.5,-2.5,FanDuel,-106,-2.5 -105,49.8,-3.3,-6.2
+2026-12-12T18:01:05Z,2026_14_TB_BAL,TB at BAL,spreads,away,Tampa Bay Buccaneers +2.5,2.5,DraftKings,-107,+2.5 -107,50.2,-2.8,-5.7
+2026-12-12T18:01:05Z,2026_14_TB_BAL,TB at BAL,totals,over,Over 43.5,43.5,Fanatics,-105,43.5 -105,49.3,-3.7,-5.8
+2026-12-12T18:01:05Z,2026_14_TB_BAL,TB at BAL,totals,under,Under 43.5,43.5,Caesars,-110,43.5 -111,50.7,-3.3,-5.3
+2026-12-12T18:01:05Z,2026_14_TEN_DET,TEN at DET,spreads,home,Detroit Lions -10,-10.0,DraftKings,-105,-10.5 +103,47.8,-2.9,-5.6
+2026-12-12T18:01:05Z,2026_14_TEN_DET,TEN at DET,spreads,away,Tennessee Titans +9.5,9.5,FanDuel,100,+10.5 -116,52.2,-3.0,-7.4
+2026-12-12T18:01:05Z,2026_14_TEN_DET,TEN at DET,totals,over,Over 53.5,53.5,DraftKings,-109,53 -115,51.6,-4.2,-8.4
+2026-12-12T18:01:05Z,2026_14_TEN_DET,TEN at DET,totals,under,Under 53.5,53.5,FanDuel,100,53 -101,48.4,0.1,-4.4
+2026-12-12T18:01:05Z,2026_14_HOU_WAS,HOU at WAS,anytime_td,yes,Jayden Daniels anytime TD,0.5,BetRivers,380,+295,21.6,3.8,
+2026-12-12T18:01:05Z,2026_14_HOU_WAS,HOU at WAS,anytime_td,yes,Jacory Croskey-Merritt anytime TD,0.5,BetMGM,100,-112,50.0,0.0,
+2026-12-12T18:01:05Z,2026_14_DEN_NYJ,DEN at NYJ,anytime_td,yes,Jonah Coleman anytime TD,0.5,BetMGM,-135,-146,56.7,-1.3,
+2026-12-12T18:01:05Z,2026_14_KC_CIN,KC at CIN,anytime_td,yes,Ja'Marr Chase anytime TD,0.5,BetMGM,110,+101,46.8,-1.7,
+2026-12-12T18:01:05Z,2026_14_TB_BAL,TB at BAL,anytime_td,yes,Derrick Henry anytime TD,0.5,BetRivers,-155,-164,59.6,-2.0,
+2026-12-12T18:01:05Z,2026_14_IND_PHI,IND at PHI,anytime_td,yes,Anthony Richardson anytime TD,0.5,BetMGM,175,+158,35.5,-2.3,
+2026-12-12T18:01:05Z,2026_14_NO_CAR,NO at CAR,anytime_td,yes,Chuba Hubbard anytime TD,0.5,FanDuel,-190,-198,64.0,-2.3,
+2026-12-12T18:01:05Z,2026_14_CHI_MIA,CHI at MIA,anytime_td,yes,Rome Odunze anytime TD,0.5,BetRivers,163,+148,37.1,-2.4,
+2026-12-12T18:01:05Z,2026_14_NO_CAR,NO at CAR,anytime_td,yes,Travis Etienne Jr. anytime TD,0.5,FanDuel,165,+153,36.3,-3.9,
+2026-12-12T18:01:05Z,2026_14_CHI_MIA,CHI at MIA,anytime_td,yes,Luther Burden III anytime TD,0.5,BetRivers,170,+158,35.5,-4.1,
+2026-12-12T18:01:05Z,2026_14_KC_CIN,KC at CIN,anytime_td,yes,Kenneth Walker III anytime TD,0.5,Caesars,-193,-190,63.0,-4.3,
+2026-12-12T18:01:05Z,2026_14_ATL_CLE,ATL at CLE,anytime_td,yes,Bijan Robinson anytime TD,0.5,Caesars,-110,-112,50.0,-4.5,
