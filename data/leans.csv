@@ -17,3 +17,6 @@ lean_id,snapshot_utc,game_id,game,market,side,bet,line,book,price,pinnacle,fair_
 16,2026-12-12T18:01:05Z,2026_14_HOU_WAS,HOU at WAS,anytime_td,yes,Jayden Daniels anytime TD,0.5,BetRivers,380,+295,21.6,3.8,,,,,,Pending,
 17,2026-12-12T21:06:08Z,2026_14_LA_SF,LA at SF,anytime_td,yes,Brock Purdy anytime TD,0.5,DraftKings,475,+352,18.3,5.4,,,,,,Pending,
 18,2026-12-12T21:06:08Z,2026_14_LA_SF,LA at SF,anytime_td,yes,Christian McCaffrey anytime TD,0.5,BetMGM,-165,-187,62.7,0.7,,,,,,Pending,
+19,2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,totals,under,Under 51,51.0,BetOnline,-110,50.5 -112,50.9,1.6,-2.8,,,,,Pending,
+20,2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,Christian Watson anytime TD,0.5,BetMGM,125,+107,45.3,1.9,,,,,,Pending,
+21,2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,James Cook anytime TD,0.5,DraftKings,-145,-162,59.3,0.2,,,,,,Pending,
