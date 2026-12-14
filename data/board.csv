@@ -1,14 +1,8 @@
 snapshot_utc,game_id,game,market,side,bet,line,book,price,pinnacle,fair_pct,ev_pct,worst_ev_pct
-2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,spreads,home,Green Bay Packers +2.5,2.5,Caesars,-102,+2.5 -101,48.7,-3.5,-6.1
-2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,spreads,away,Buffalo Bills -2.5,-2.5,FanDuel,-112,-2.5 -112,51.3,-3.0,-5.3
-2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,totals,over,Over 50.5,50.5,Fanatics,-110,50.5 -104,49.1,-6.2,-10.3
-2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,totals,under,Under 51,51.0,BetOnline,-110,50.5 -112,50.9,1.6,-2.8
-2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,Christian Watson anytime TD,0.5,BetMGM,125,+107,45.3,1.9,
-2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,James Cook anytime TD,0.5,DraftKings,-145,-162,59.3,0.2,
-2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,Josh Jacobs anytime TD,0.5,BetRivers,-127,-136,54.9,-1.9,
-2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,Josh Allen anytime TD,0.5,BetRivers,-148,-146,56.7,-5.0,
-2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,Tucker Kraft anytime TD,0.5,BetMGM,240,+219,27.9,-5.2,
-2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,Matthew Golden anytime TD,0.5,BetMGM,115,+113,44.0,-5.5,
-2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,Khalil Shakir anytime TD,0.5,Fanatics,340,+305,21.0,-7.6,
-2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,DJ Moore anytime TD,0.5,BetRivers,215,+219,27.9,-12.1,
-2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,Dalton Kincaid anytime TD,0.5,Bovada,295,+305,21.0,-17.0,
+2026-12-14T01:15:45Z,2026_14_PIT_JAX,PIT at JAX,spreads,home,Jacksonville Jaguars -6.5,-6.5,Caesars,-107,-6.5 -104,49.5,-4.2,-7.0
+2026-12-14T01:15:45Z,2026_14_PIT_JAX,PIT at JAX,spreads,away,Pittsburgh Steelers +6.5,6.5,BetOnline,-106,+6.5 -108,50.5,-1.9,-4.9
+2026-12-14T01:15:45Z,2026_14_PIT_JAX,PIT at JAX,totals,over,Over 37.5,37.5,BetMGM,-108,37 -121,52.8,-1.1,-3.2
+2026-12-14T01:15:45Z,2026_14_PIT_JAX,PIT at JAX,totals,under,Under 37.5,37.5,BetRivers,-108,37 +104,47.2,-6.3,-7.1
+2026-12-14T01:15:45Z,2026_14_PIT_JAX,PIT at JAX,anytime_td,yes,DK Metcalf anytime TD,0.5,BetMGM,400,+330,18.6,-7.2,
+2026-12-14T01:15:45Z,2026_14_PIT_JAX,PIT at JAX,anytime_td,yes,Jakobi Meyers anytime TD,0.5,DraftKings,175,+165,33.7,-7.4,
+2026-12-14T01:15:45Z,2026_14_PIT_JAX,PIT at JAX,anytime_td,yes,Jaylen Warren anytime TD,0.5,DraftKings,210,+205,28.5,-11.5,
