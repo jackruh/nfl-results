@@ -43,20 +43,20 @@ pick_id,week,posted_utc,kickoff_utc,game,player,market,pick,book,price,fair_prob
 42,2026 Wk 13,2026-12-05T21:06:00Z,2026-12-06T21:25Z,BUF @ NE,Dawson Knox,Receiving yds,Under 10.5,DraftKings,-113,54.9,3.5,,,Loss,-1.0,Paper
 43,2026 Wk 13,2026-12-05T21:06:00Z,2026-12-06T21:05Z,PHI @ ARI,DeVonta Smith,Receptions,Under 5.5,DraftKings,-119,56.2,3.4,51.5,-2.82,Win,0.84,Paper
 44,2026 Wk 13,2026-12-05T21:06:00Z,2026-12-06T21:25Z,BUF @ NE,Khalil Shakir,Receptions,Over 3.5,DraftKings,+102,51.1,3.1,54.3,4.81,Win,1.02,Paper
-45,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,CHI @ MIA,Kyle Monangai,Rush attempts,Under 13.5,Bovada,+110,51.7,8.5,,,Pending,,Paper
-46,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,TB @ BAL,Josh Cuevas,Receptions,Over 1.5,DraftKings,+166,39.9,6.2,,,Pending,,Paper
-47,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,DEN @ NYJ,Kenyon Sadiq,Receiving yds,Under 18.5,DraftKings,-108,55.1,6.1,,,Pending,,Paper
-48,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,CHI @ MIA,Stephen Carlson,Receptions,Over 1.5,BetRivers,+110,49.8,4.6,,,Pending,,Paper
-49,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,DEN @ NYJ,Breece Hall,Receptions,Under 2.5,DraftKings,-129,58.7,4.1,,,Pending,,Paper
-50,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,TB @ BAL,Jacoby Brissett,Rushing yds,Over 3.5,BetRivers,-117,55.9,3.7,,,Pending,,Paper
-51,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,ATL @ CLE,Drake London,Receptions,Over 4.5,Bovada,+110,49.4,3.7,,,Pending,,Paper
-52,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,DEN @ NYJ,Pat Bryant,Receiving yds,Over 33.5,FanDuel,-114,55.1,3.4,,,Pending,,Paper
-53,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,DEN @ NYJ,Kenyon Sadiq,Receptions,Under 2.5,DraftKings,-179,66.3,3.4,,,Pending,,Paper
-54,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,KC @ CIN,Patrick Mahomes,Rush attempts,Under 2.5,DraftKings,+115,48.0,3.2,,,Pending,,Paper
-55,2026 Wk 14,2026-12-12T21:06:08Z,2026-12-13T21:25Z,LA @ SF,Kyren Williams,Rush attempts,Under 6.5,Bovada,+110,51.5,8.1,,,Pending,,Paper
-56,2026 Wk 14,2026-12-12T21:06:08Z,2026-12-13T21:05Z,LAC @ LV,Omarion Hampton,Receptions,Over 1.5,BetRivers,+143,44.1,7.1,,,Pending,,Paper
-57,2026 Wk 14,2026-12-12T21:06:08Z,2026-12-13T21:25Z,NYG @ SEA,Isaiah Likely,Receptions,Under 4.5,Bovada,-110,54.3,3.7,,,Pending,,Paper
-58,2026 Wk 14,2026-12-12T21:06:08Z,2026-12-13T21:25Z,LA @ SF,Xavier Smith,Receptions,Under 0.5,FanDuel,+152,41.0,3.4,,,Pending,,Paper
-59,2026 Wk 14,2026-12-12T21:06:08Z,2026-12-13T21:25Z,NYG @ SEA,Malik Nabers,Receptions,Under 5.5,Bovada,-105,52.8,3.2,,,Pending,,Paper
-60,2026 Wk 14,2026-12-13T01:21:23Z,2026-12-14T01:20Z,BUF @ GB,Keon Coleman,Receptions,Under 1.5,FanDuel,-118,56.2,3.8,,,Pending,,Paper
-61,2026 Wk 14,2026-12-14T01:15:45Z,2026-12-15T01:15Z,PIT @ JAX,Travis Hunter,Receptions,Under 1.5,FanDuel,+126,45.8,3.5,,,Pending,,Paper
+45,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,CHI @ MIA,Kyle Monangai,Rush attempts,Under 13.5,Bovada,+110,51.7,8.5,,,Loss,-1.0,Paper
+46,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,TB @ BAL,Josh Cuevas,Receptions,Over 1.5,DraftKings,+166,39.9,6.2,38.8,1.19,Win,1.66,Paper
+47,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,DEN @ NYJ,Kenyon Sadiq,Receiving yds,Under 18.5,DraftKings,-108,55.1,6.1,,,Loss,-1.0,Paper
+48,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,CHI @ MIA,Stephen Carlson,Receptions,Over 1.5,BetRivers,+110,49.8,4.6,47.9,0.33,Loss,-1.0,Paper
+49,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,DEN @ NYJ,Breece Hall,Receptions,Under 2.5,DraftKings,-129,58.7,4.1,58.0,1.65,Loss,-1.0,Paper
+50,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,TB @ BAL,Jacoby Brissett,Rushing yds,Over 3.5,BetRivers,-117,55.9,3.7,55.0,1.07,Loss,-1.0,Paper
+51,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,ATL @ CLE,Drake London,Receptions,Over 4.5,Bovada,+110,49.4,3.7,49.4,1.73,Win,1.1,Paper
+52,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,DEN @ NYJ,Pat Bryant,Receiving yds,Over 33.5,FanDuel,-114,55.1,3.4,,,Win,0.877,Paper
+53,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,DEN @ NYJ,Kenyon Sadiq,Receptions,Under 2.5,DraftKings,-179,66.3,3.4,66.0,1.89,Win,0.559,Paper
+54,2026 Wk 14,2026-12-12T18:01:05Z,2026-12-13T18:00Z,KC @ CIN,Patrick Mahomes,Rush attempts,Under 2.5,DraftKings,+115,48.0,3.2,46.8,0.28,Loss,-1.0,Paper
+55,2026 Wk 14,2026-12-12T21:06:08Z,2026-12-13T21:25Z,LA @ SF,Kyren Williams,Rush attempts,Under 6.5,Bovada,+110,51.5,8.1,55.0,7.37,Win,1.1,Paper
+56,2026 Wk 14,2026-12-12T21:06:08Z,2026-12-13T21:05Z,LAC @ LV,Omarion Hampton,Receptions,Over 1.5,BetRivers,+143,44.1,7.1,42.6,1.44,Loss,-1.0,Paper
+57,2026 Wk 14,2026-12-12T21:06:08Z,2026-12-13T21:25Z,NYG @ SEA,Isaiah Likely,Receptions,Under 4.5,Bovada,-110,54.3,3.7,53.9,1.54,Loss,-1.0,Paper
+58,2026 Wk 14,2026-12-12T21:06:08Z,2026-12-13T21:25Z,LA @ SF,Xavier Smith,Receptions,Under 0.5,FanDuel,+152,41.0,3.4,38.2,-1.51,Loss,-1.0,Paper
+59,2026 Wk 14,2026-12-12T21:06:08Z,2026-12-13T21:25Z,NYG @ SEA,Malik Nabers,Receptions,Under 5.5,Bovada,-105,52.8,3.2,58.1,6.87,Loss,-1.0,Paper
+60,2026 Wk 14,2026-12-13T01:21:23Z,2026-12-14T01:20Z,BUF @ GB,Keon Coleman,Receptions,Under 1.5,FanDuel,-118,56.2,3.8,53.2,-0.92,Win,0.847,Paper
+61,2026 Wk 14,2026-12-14T01:15:45Z,2026-12-15T01:15Z,PIT @ JAX,Travis Hunter,Receptions,Under 1.5,FanDuel,+126,45.8,3.5,47.5,3.27,Win,1.26,Paper
