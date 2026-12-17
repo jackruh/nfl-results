@@ -20,3 +20,4 @@ lean_id,snapshot_utc,game_id,game,market,side,bet,line,book,price,pinnacle,fair_
 19,2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,totals,under,Under 51,51.0,BetOnline,-110,50.5 -112,50.9,1.6,-2.8,51.5,0.471,-5.28,77.0,Loss,
 20,2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,Christian Watson anytime TD,0.5,BetMGM,125,+107,45.3,1.9,,0.5,0.4537,0.93,1.0,Win,
 21,2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,James Cook anytime TD,0.5,DraftKings,-145,-162,59.3,0.2,,0.5,0.5943,0.24,2.0,Win,
+22,2026-12-17T01:21:20Z,2026_15_SF_LAC,SF at LAC,anytime_td,yes,George Kittle anytime TD,0.5,BetRivers,128,+107,45.3,3.3,,,,,,Pending,
