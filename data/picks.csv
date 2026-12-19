@@ -60,3 +60,6 @@ pick_id,week,posted_utc,kickoff_utc,game,player,market,pick,book,price,fair_prob
 59,2026 Wk 14,2026-12-12T21:06:08Z,2026-12-13T21:25Z,NYG @ SEA,Malik Nabers,Receptions,Under 5.5,Bovada,-105,52.8,3.2,58.1,6.87,Loss,-1.0,Paper
 60,2026 Wk 14,2026-12-13T01:21:23Z,2026-12-14T01:20Z,BUF @ GB,Keon Coleman,Receptions,Under 1.5,FanDuel,-118,56.2,3.8,53.2,-0.92,Win,0.847,Paper
 61,2026 Wk 14,2026-12-14T01:15:45Z,2026-12-15T01:15Z,PIT @ JAX,Travis Hunter,Receptions,Under 1.5,FanDuel,+126,45.8,3.5,47.5,3.27,Win,1.26,Paper
+62,2026 Wk 15,2026-12-19T01:20:58Z,2026-12-20T01:20Z,CHI @ BUF,Josh Allen,Rush attempts,Under 8.5,Fanatics,-110,55.1,5.2,,,Pending,,Paper
+63,2026 Wk 15,2026-12-19T01:20:58Z,2026-12-20T01:20Z,CHI @ BUF,Khalil Shakir,Receptions,Over 4.5,BetRivers,+123,47.1,5.0,,,Pending,,Paper
+64,2026 Wk 15,2026-12-19T01:20:58Z,2026-12-20T01:20Z,CHI @ BUF,Ty Johnson,Receptions,Under 1.5,DraftKings,+140,43.4,4.1,,,Pending,,Paper
