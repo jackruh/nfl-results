@@ -21,3 +21,6 @@ lean_id,snapshot_utc,game_id,game,market,side,bet,line,book,price,pinnacle,fair_
 20,2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,Christian Watson anytime TD,0.5,BetMGM,125,+107,45.3,1.9,,0.5,0.4537,0.93,1.0,Win,
 21,2026-12-13T01:21:23Z,2026_14_BUF_GB,BUF at GB,anytime_td,yes,James Cook anytime TD,0.5,DraftKings,-145,-162,59.3,0.2,,0.5,0.5943,0.24,2.0,Win,
 22,2026-12-17T01:21:20Z,2026_15_SF_LAC,SF at LAC,anytime_td,yes,George Kittle anytime TD,0.5,BetRivers,128,+107,45.3,3.3,,,,,,Pending,
+23,2026-12-19T18:00:38Z,2026_15_BAL_PIT,BAL at PIT,anytime_td,yes,Derrick Henry anytime TD,0.5,BetRivers,-103,-127,53.2,4.8,,,,,,Pending,
+24,2026-12-19T18:00:38Z,2026_15_ATL_WAS,ATL at WAS,anytime_td,yes,Stefon Diggs anytime TD,0.5,BetMGM,210,+173,33.3,3.1,,,,,,Pending,
+25,2026-12-19T18:00:38Z,2026_15_IND_TEN,IND at TEN,anytime_td,yes,Carnell Tate anytime TD,0.5,Fanatics,150,+127,41.0,2.5,,,,,,Pending,
