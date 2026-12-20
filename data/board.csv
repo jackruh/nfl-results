@@ -1,25 +1,14 @@
 snapshot_utc,game_id,game,market,side,bet,line,book,price,pinnacle,fair_pct,ev_pct,worst_ev_pct
-2026-12-19T21:05:34Z,2026_15_DAL_LA,DAL at LA,spreads,home,Los Angeles Rams -3.5,-3.5,Caesars,-108,-3.5 -108,50.5,-2.8,-5.7
-2026-12-19T21:05:34Z,2026_15_DAL_LA,DAL at LA,spreads,away,Dallas Cowboys +3.5,3.5,FanDuel,-105,+3.5 -104,49.5,-3.3,-6.6
-2026-12-19T21:05:34Z,2026_15_DAL_LA,DAL at LA,totals,over,Over 51.5,51.5,FanDuel,-108,51 -118,52.1,-4.0,-10.3
-2026-12-19T21:05:34Z,2026_15_DAL_LA,DAL at LA,totals,under,Under 52.5,52.5,BetRivers,-112,51 +101,47.9,-0.4,-5.1
-2026-12-19T21:05:34Z,2026_15_DEN_LV,DEN at LV,spreads,home,Las Vegas Raiders +6.5,6.5,FanDuel,100,+7 -109,50.7,-2.9,-7.4
-2026-12-19T21:05:34Z,2026_15_DEN_LV,DEN at LV,spreads,away,Denver Broncos -7,-7.0,DraftKings,101,-7 -103,49.3,-0.8,-5.7
-2026-12-19T21:05:34Z,2026_15_DEN_LV,DEN at LV,totals,over,Over 45,45.0,BetOnline,-110,45.5 -105,49.3,-3.3,-5.0
-2026-12-19T21:05:34Z,2026_15_DEN_LV,DEN at LV,totals,under,Under 45.5,45.5,Bovada,-112,45.5 -111,50.7,-4.1,-8.1
-2026-12-19T21:05:34Z,2026_15_NYJ_ARI,NYJ at ARI,spreads,home,Arizona Cardinals +5,5.0,Caesars,-106,+5.5 -115,51.9,-1.6,-5.1
-2026-12-19T21:05:34Z,2026_15_NYJ_ARI,NYJ at ARI,spreads,away,New York Jets -4.5,-4.5,Bovada,-112,-5.5 +102,48.1,-3.9,-7.8
-2026-12-19T21:05:34Z,2026_15_NYJ_ARI,NYJ at ARI,totals,over,Over 42.5,42.5,FanDuel,-115,43.5 -102,48.7,-2.5,-8.7
-2026-12-19T21:05:34Z,2026_15_NYJ_ARI,NYJ at ARI,totals,under,Under 43.5,43.5,BetRivers,-108,43.5 -114,51.3,-1.1,-6.6
-2026-12-19T21:05:34Z,2026_15_DEN_LV,DEN at LV,anytime_td,yes,Pat Bryant anytime TD,0.5,FanDuel,230,+199,30.1,-0.7,
-2026-12-19T21:05:34Z,2026_15_DEN_LV,DEN at LV,anytime_td,yes,Brock Bowers anytime TD,0.5,BetMGM,155,+138,38.9,-0.8,
-2026-12-19T21:05:34Z,2026_15_DAL_LA,DAL at LA,anytime_td,yes,Blake Corum anytime TD,0.5,BetMGM,-250,-268,70.6,-1.2,
-2026-12-19T21:05:34Z,2026_15_DAL_LA,DAL at LA,anytime_td,yes,Javonte Williams anytime TD,0.5,BetRivers,-159,-171,60.6,-1.3,
-2026-12-19T21:05:34Z,2026_15_NYJ_ARI,NYJ at ARI,anytime_td,yes,Garrett Wilson anytime TD,0.5,Bovada,170,+153,36.3,-2.1,
-2026-12-19T21:05:34Z,2026_15_DAL_LA,DAL at LA,anytime_td,yes,Kyren Williams anytime TD,0.5,BetRivers,110,+102,46.5,-2.4,
-2026-12-19T21:05:34Z,2026_15_DEN_LV,DEN at LV,anytime_td,yes,Jonah Coleman anytime TD,0.5,BetMGM,-150,-155,58.2,-3.0,
-2026-12-19T21:05:34Z,2026_15_DAL_LA,DAL at LA,anytime_td,yes,CeeDee Lamb anytime TD,0.5,FanDuel,-115,-117,51.1,-4.4,
-2026-12-19T21:05:34Z,2026_15_DAL_LA,DAL at LA,anytime_td,yes,George Pickens anytime TD,0.5,BetMGM,140,+133,39.8,-4.4,
-2026-12-19T21:05:34Z,2026_15_NYJ_ARI,NYJ at ARI,anytime_td,yes,Trey McBride anytime TD,0.5,BetRivers,145,+138,38.9,-4.7,
-2026-12-19T21:05:34Z,2026_15_DEN_LV,DEN at LV,anytime_td,yes,Jaylen Waddle anytime TD,0.5,BetMGM,220,+204,29.5,-5.6,
-2026-12-19T21:05:34Z,2026_15_NYJ_ARI,NYJ at ARI,anytime_td,yes,Breece Hall anytime TD,0.5,FanDuel,125,+123,41.8,-5.9,
+2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,spreads,home,Minnesota Vikings -4.5,-4.5,DraftKings,100,-4.5 -101,48.9,-2.3,-6.7
+2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,spreads,away,Detroit Lions +4.5,4.5,BetRivers,-110,+4.5 -111,51.1,-2.4,-6.2
+2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,totals,over,Over 45,45.0,Caesars,-106,44.5 -111,50.7,-3.6,-7.5
+2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,totals,under,Under 45.5,45.5,BetRivers,-110,44.5 -105,49.3,-1.6,-5.2
+2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,T.J. Hockenson anytime TD,0.5,Fanatics,185,+158,35.5,1.3,
+2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Jameson Williams anytime TD,0.5,BetRivers,285,+239,26.0,-0.1,
+2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Amon-Ra St. Brown anytime TD,0.5,BetRivers,143,+133,39.8,-3.2,
+2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Jordan Mason anytime TD,0.5,BetMGM,200,+183,32.1,-3.8,
+2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Justin Jefferson anytime TD,0.5,DraftKings,-145,-146,56.7,-4.2,
+2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Jahmyr Gibbs anytime TD,0.5,BetRivers,-177,-169,60.3,-5.6,
+2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Aaron Jones anytime TD,0.5,BetMGM,160,+153,36.3,-5.7,
+2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Jordan Addison anytime TD,0.5,FanDuel,240,+224,27.4,-6.9,
+2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Sam LaPorta anytime TD,0.5,DraftKings,340,+335,19.2,-15.5,
