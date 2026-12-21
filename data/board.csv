@@ -1,14 +1,9 @@
 snapshot_utc,game_id,game,market,side,bet,line,book,price,pinnacle,fair_pct,ev_pct,worst_ev_pct
-2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,spreads,home,Minnesota Vikings -4.5,-4.5,DraftKings,100,-4.5 -101,48.9,-2.3,-6.7
-2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,spreads,away,Detroit Lions +4.5,4.5,BetRivers,-110,+4.5 -111,51.1,-2.4,-6.2
-2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,totals,over,Over 45,45.0,Caesars,-106,44.5 -111,50.7,-3.6,-7.5
-2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,totals,under,Under 45.5,45.5,BetRivers,-110,44.5 -105,49.3,-1.6,-5.2
-2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,T.J. Hockenson anytime TD,0.5,Fanatics,185,+158,35.5,1.3,
-2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Jameson Williams anytime TD,0.5,BetRivers,285,+239,26.0,-0.1,
-2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Amon-Ra St. Brown anytime TD,0.5,BetRivers,143,+133,39.8,-3.2,
-2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Jordan Mason anytime TD,0.5,BetMGM,200,+183,32.1,-3.8,
-2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Justin Jefferson anytime TD,0.5,DraftKings,-145,-146,56.7,-4.2,
-2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Jahmyr Gibbs anytime TD,0.5,BetRivers,-177,-169,60.3,-5.6,
-2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Aaron Jones anytime TD,0.5,BetMGM,160,+153,36.3,-5.7,
-2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Jordan Addison anytime TD,0.5,FanDuel,240,+224,27.4,-6.9,
-2026-12-20T01:20:45Z,2026_15_DET_MIN,DET at MIN,anytime_td,yes,Sam LaPorta anytime TD,0.5,DraftKings,340,+335,19.2,-15.5,
+2026-12-21T01:15:43Z,2026_15_NE_KC,NE at KC,spreads,home,Kansas City Chiefs -10.5,-10.5,BetRivers,-106,-10.5 -109,50.7,-1.5,-5.2
+2026-12-21T01:15:43Z,2026_15_NE_KC,NE at KC,spreads,away,New England Patriots +10.5,10.5,BetOnline,-105,+10.5 -103,49.3,-3.7,-7.8
+2026-12-21T01:15:43Z,2026_15_NE_KC,NE at KC,totals,over,Over 37.5,37.5,DraftKings,-101,37.5 +101,47.9,-4.7,-7.1
+2026-12-21T01:15:43Z,2026_15_NE_KC,NE at KC,totals,under,Under 37,37.0,Caesars,-107,37.5 -118,52.1,-1.7,-4.1
+2026-12-21T01:15:43Z,2026_15_NE_KC,NE at KC,anytime_td,yes,Kenneth Walker III anytime TD,0.5,BetMGM,-155,-157,58.9,-3.1,
+2026-12-21T01:15:43Z,2026_15_NE_KC,NE at KC,anytime_td,yes,Rashee Rice anytime TD,0.5,DraftKings,290,+278,23.4,-8.6,
+2026-12-21T01:15:43Z,2026_15_NE_KC,NE at KC,anytime_td,yes,Travis Kelce anytime TD,0.5,DraftKings,235,+232,27.2,-8.9,
+2026-12-21T01:15:43Z,2026_15_NE_KC,NE at KC,anytime_td,yes,Josh Downs anytime TD,0.5,BetMGM,250,+257,25.0,-12.4,
